@@ -1,0 +1,177 @@
+/* Netflix 2 — estilos simples, responsivos e mobile-first */
+:root {
+  --fundo: #141414;
+  --painel: #242424;
+  --texto: #fff;
+  --suave: #b3b3b3;
+  --vermelho: #e50914;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--fundo);
+  color: var(--texto);
+  font: 16px/1.5 Arial, Helvetica, sans-serif;
+}
+a { color: inherit; }
+a:focus-visible, summary:focus-visible, input:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+.skip-link { position: absolute; top: -50px; left: 10px; padding: 8px; background: white; color: black; }
+.skip-link:focus { top: 10px; }
+
+/* Cabeçalho e navegação */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 12px 5%;
+  background: #080808;
+}
+.logo { color: var(--vermelho); font-size: 23px; font-weight: bold; letter-spacing: 1px; text-decoration: none; }
+.logo span { color: white; }
+.menu { position: relative; }
+.menu summary { cursor: pointer; list-style: none; }
+.menu summary::-webkit-details-marker { display: none; }
+.menu nav {
+  position: absolute;
+  top: 34px;
+  left: 0;
+  display: grid;
+  min-width: 190px;
+  padding: 8px;
+  background: var(--painel);
+  border: 1px solid #555;
+}
+.menu nav input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+.menu nav label, .menu nav a {
+  display: block;
+  padding: 9px;
+  color: var(--texto);
+  text-decoration: none;
+  cursor: pointer;
+}
+.menu nav label:hover, .menu nav a:hover { background: #444; }
+.menu nav input:checked + label {
+  color: #ff777d;
+  font-weight: bold;
+}
+.menu nav input:focus-visible + label {
+  outline: 2px solid white;
+  outline-offset: -2px;
+}
+
+/* Destaque */
+.destaque {
+  min-height: 340px;
+  display: flex;
+  align-items: center;
+  padding: 35px 7%;
+  background:
+    linear-gradient(90deg, #141414 0%, rgb(20 20 20 / 85%) 45%, rgb(20 20 20 / 15%) 100%),
+    url("https://image.tmdb.org/t/p/w780/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg") center 35%/cover;
+}
+.destaque > div { max-width: 540px; }
+.etiqueta { color: #ff777d; font-size: 12px; font-weight: bold; letter-spacing: 2px; }
+h1 { margin: 8px 0; font-size: clamp(34px, 7vw, 58px); line-height: 1.05; }
+.botao { display: inline-block; margin-top: 8px; padding: 9px 18px; border-radius: 4px; background: var(--vermelho); text-decoration: none; font-weight: bold; }
+
+/* Cartazes e catálogo */
+.catalogo { width: 90%; max-width: 1100px; margin: 28px auto; }
+h2 { margin: 0 0 12px; font-size: 24px; }
+.grelha { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.cartao { min-width: 0; text-decoration: none; }
+.cartao img { display: block; width: 100%; aspect-ratio: 2/3; object-fit: cover; border-radius: 4px; background: var(--painel); }
+.cartao h3 { margin: 7px 0 0; font-size: 15px; }
+.cartao p { margin: 2px 0 0; color: var(--suave); font-size: 13px; }
+
+/* Filtros do catálogo sem JavaScript */
+body:has(#filtro-series:checked) .cartao:not([data-categoria="series"]),
+body:has(#filtro-filmes:checked) .cartao:not([data-categoria="filmes"]),
+body:has(#filtro-curtas:checked) .cartao:not([data-categoria="curtas"]),
+body:has(#filtro-originais:checked) .cartao:not([data-categoria="originais"]),
+body:has(#filtro-documentarios:checked) .cartao:not([data-categoria="documentarios"]) {
+  display: none;
+}
+
+/* Definições */
+.definicoes { width: 90%; max-width: 650px; margin: 40px auto; }
+fieldset { padding: 12px; border: 1px solid #666; border-radius: 5px; }
+legend { padding: 0 6px; }
+.definicoes label { display: flex; justify-content: space-between; gap: 12px; padding: 10px 3px; border-bottom: 1px solid #444; }
+.definicoes label:last-child { border: 0; }
+input { width: 20px; height: 20px; accent-color: var(--vermelho); }
+.definicoes small { color: var(--suave); }
+
+/* Páginas de detalhes sem JavaScript */
+.detalhe { display: none; min-height: 55vh; padding: 35px 7%; }
+.detalhe:target { display: block; }
+.detalhe a { color: #ff777d; }
+.detalhe-conteudo {
+  display: grid;
+  grid-template-columns: minmax(0, 280px) minmax(0, 1fr);
+  align-items: start;
+  gap: 32px;
+  max-width: 1050px;
+  margin: 24px auto 0;
+}
+.detalhe-cartaz {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 420px;
+  object-fit: contain;
+  object-position: top;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px #0009;
+}
+.detalhe-texto { min-width: 0; padding-top: 8px; }
+.detalhe h2 { margin: 0 0 14px; font-size: clamp(30px, 4vw, 48px); line-height: 1.1; }
+.detalhe-texto p { max-width: 650px; line-height: 1.7; color: var(--suave); }
+.detalhe-texto p:first-of-type { color: #f5c518; font-weight: bold; }
+body:has(.detalhe:target) main > section:not(.detalhe) { display: none; }
+
+@media (max-width: 560px) {
+  .detalhe { padding: 24px 5%; }
+  .detalhe-conteudo {
+    grid-template-columns: minmax(110px, 34%) minmax(0, 1fr);
+    gap: 18px;
+  }
+  .detalhe-cartaz { width: 100%; max-height: 300px; margin: 0; }
+  .detalhe-texto { padding-top: 0; }
+  .detalhe h2 { font-size: clamp(22px, 5vw, 32px); }
+  .detalhe-texto p { font-size: 14px; }
+}
+
+@media (max-width: 360px) {
+  .detalhe-conteudo { grid-template-columns: 100px minmax(0, 1fr); gap: 12px; }
+  .detalhe h2 { font-size: 21px; }
+  .detalhe-texto p { font-size: 13px; }
+}
+
+/* Rodapé */
+footer { padding: 24px 12px; background: #080808; text-align: center; }
+footer p { color: var(--suave); font-size: 13px; }
+
+/* Ajustes para ecrãs maiores */
+@media (min-width: 600px) {
+  .grelha { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .destaque { min-height: 420px; }
+}
+@media (min-width: 950px) {
+  .grelha { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

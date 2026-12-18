@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Netflix 2 — filmes, séries e documentários.">
+  <title>Netflix 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+  <header>
+    <a class="logo" href="#inicio">NETFLIX <span>2</span></a>
+    <details class="menu">
+      <summary>☰ Categorias</summary>
+      <nav aria-label="Filtrar catálogo">
+        <input type="radio" name="filtro" id="filtro-todos" checked>
+        <label for="filtro-todos">Mostrar todos</label>
+        <input type="radio" name="filtro" id="filtro-series">
+        <label for="filtro-series">Séries</label>
+        <input type="radio" name="filtro" id="filtro-filmes">
+        <label for="filtro-filmes">Filmes</label>
+        <input type="radio" name="filtro" id="filtro-curtas">
+        <label for="filtro-curtas">Curtas</label>
+        <input type="radio" name="filtro" id="filtro-originais">
+        <label for="filtro-originais">Originais</label>
+        <input type="radio" name="filtro" id="filtro-documentarios">
+        <label for="filtro-documentarios">Documentários</label>
+        <a href="#definicoes">Definições</a>
+      </nav>
+    </details>
+  </header>
+
+  <main id="conteudo">
+    <section class="destaque" id="inicio">
+      <div>
+        <p class="etiqueta">EM DESTAQUE</p>
+        <h1>Dune: Parte Dois</h1>
+        <p>2024　·　Ficção científica　·　★ 8,5/10</p>
+        <p>Paul Atreides une-se a Chani e aos Fremen numa jornada de vingança e de destino, enquanto tenta evitar um futuro terrível.</p>
+        <a class="botao" href="#dune">Ver detalhes</a>
+      </div>
+    </section>
+
+    <section class="catalogo" id="catalogo">
+      <h2>Catálogo</h2>
+      <div class="grelha">
+<a class="cartao" data-categoria="series" href="#stranger"><img src="https://image.tmdb.org/t/p/w500/49WJfeN0moxb9IPfGn8AIqMGskD.jpg" alt="Cartaz da série Stranger Things"><h3>Stranger Things</h3><p>2016 · ★ 8,6/10</p></a>
+<a class="cartao" data-categoria="series" href="#wednesday"><img src="https://image.tmdb.org/t/p/w500/9PFonBhy4cQy7Jz20NpMygczOkv.jpg" alt="Cartaz da série Wednesday"><h3>Wednesday</h3><p>2022 · ★ 8,0/10</p></a>
+<a class="cartao" data-categoria="filmes" href="#dune"><img src="https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg" alt="Cartaz do filme Dune: Parte Dois"><h3>Dune: Parte Dois</h3><p>2024 · ★ 8,5/10</p></a>
+<a class="cartao" data-categoria="filmes" href="#oppenheimer"><img src="https://image.tmdb.org/t/p/w500/ptpr0kGAckfQkJeJIt8st5dglvd.jpg" alt="Cartaz do filme Oppenheimer"><h3>Oppenheimer</h3><p>2023 · ★ 8,3/10</p></a>
+<a class="cartao" data-categoria="filmes" href="#spiderverse"><img src="https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg" alt="Cartaz do filme Homem-Aranha: Através do Aranhaverso"><h3>Homem-Aranha: Através do Aranhaverso</h3><p>2023 · ★ 8,6/10</p></a>
+<a class="cartao" data-categoria="filmes" href="#insideout"><img src="https://image.tmdb.org/t/p/w500/vpnVM9B6NMmQpWeZvzLvDESb2QY.jpg" alt="Cartaz do filme Divertida-Mente 2"><h3>Divertida-Mente 2</h3><p>2024 · ★ 7,6/10</p></a>
+<a class="cartao" data-categoria="curtas" href="#paperman"><img src="https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak%3D/v3/t/assets/p9558656_p_v8_ac.jpg" alt="Imagem ilustrativa de Paperman"><h3>Paperman</h3><p>2012 · ★ 8,0/10</p></a>
+<a class="cartao" data-categoria="curtas" href="#redballoon"><img src="https://cdn.shopify.com/s/files/1/0037/8008/3782/files/le-ballon-rouge_51e74367_67d3a50d-f5fe-4114-9b5c-86a510c18b08_1024x1024.jpg?v=1677838959" alt="Imagem ilustrativa de O Balão Vermelho"><h3>O Balão Vermelho</h3><p>1956 · ★ 8,1/10</p></a>
+<a class="cartao" data-categoria="originais" href="#irishman"><img src="https://image.tmdb.org/t/p/w500/mbm8k3GFhXS0ROd9AD1gqYbIFbM.jpg" alt="Cartaz do filme O Irlandês"><h3>O Irlandês</h3><p>2019 · ★ 7,8/10</p></a>
+<a class="cartao" data-categoria="originais" href="#roma"><img src="https://www.washingtonpost.com/graphics/2019/entertainment/oscar-nominees-movie-poster-design/img/750/ROMA_Vertical-Huddle_RGB.jpg" alt="Cartaz do filme Roma"><h3>Roma</h3><p>2018 · ★ 7,7/10</p></a>
+<a class="cartao" data-categoria="documentarios" href="#ourplanet"><img src="https://s2.glbimg.com/vlGJmQptI2kuyygwU8dJl1Dny2g%3D/620x850/e.glbimg.com/og/ed/f/original/2019/08/29/nosso-planeta-netflix.jpg" alt="Imagem da série documental Our Planet"><h3>Our Planet</h3><p>2019 · ★ 9,3/10</p></a>
+<a class="cartao" data-categoria="documentarios" href="#octopus"><img src="https://www.odunion.com/files/large/28677f0d1c68c98" alt="Cartaz do documentário My Octopus Teacher"><h3>My Octopus Teacher</h3><p>2020 · ★ 8,1/10</p></a>
+      </div>
+    </section>
+
+    <section class="definicoes" id="definicoes">
+      <h2>Definições</h2>
+      <fieldset>
+        <legend>Preferências de reprodução</legend>
+        <label for="legendas">Legendas <input type="checkbox" id="legendas" checked></label>
+        <label for="velocidade">Controlo de velocidade <input type="checkbox" id="velocidade"></label>
+        <label for="voz">Atalhos de comandos de voz <input type="checkbox" id="voz"></label>
+        <label for="dois-k">Qualidade 2K <input type="checkbox" id="dois-k"></label>
+        <label for="quatro-k">Qualidade 4K <input type="checkbox" id="quatro-k"></label>
+      </fieldset>
+      <small>As definições são demonstrativas e não alteram a reprodução.</small>
+    </section>
+
+    <section class="detalhe" id="dune"><a href="#catalogo">← Voltar</a><div class="detalhe-conteudo"><img class="detalhe-cartaz" src="https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg" alt="Cartaz do filme Dune: Parte Dois"><div class="detalhe-texto"><h2>Dune: Parte Dois</h2><p>★ 8,5/10 · 2024</p><p>Paul Atreides une-se a Chani e aos Fremen numa jornada de vingança contra os conspiradores que destruíram a sua família.</p></div></div></section>
+    <section class="detalhe" id="oppenheimer"><a href="#catalogo">← Voltar</a><div class="detalhe-conteudo"><img class="detalhe-cartaz" src="https://image.tmdb.org/t/p/w500/ptpr0kGAckfQkJeJIt8st5dglvd.jpg" alt="Cartaz do filme Oppenheimer"><div class="detalhe-texto"><h2>Oppenheimer</h2><p>★ 8,3/10 · 2023</p><p>A história de J. Robert Oppenheimer e do seu papel no desenvolvimento da primeira bomba atómica.</p></div></div></section>
+    <section class="detalhe" id="spiderverse"><a href="#catalogo">← Voltar</a><div class="detalhe-conteudo"><img class="detalhe-cartaz" src="https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg" alt="Cartaz do filme Homem-Aranha: Através do Aranhaverso"><div class="detalhe-texto"><h2>Homem-Aranha: Através do Aranhaverso</h2><p>★ 8,6/10 · 2023</p><p>Miles Morales atravessa o multiverso e encontra uma equipa de Pessoas-Aranha que protege a sua própria existência.</p></div></div></section>
+    <section class="detalhe" id="insideout"><a href="#catalogo">← Voltar</a><div class="detalhe-conteudo"><img class="detalhe-cartaz" src="https://image.tmdb.org/t/p/w500/vpnVM9B6NMmQpWeZvzLvDESb2QY.jpg" alt="Cartaz do filme Divertida-Mente 2"><div class="detalhe-texto"><h2>Divertida-Mente 2</h2><p>★ 7,6/10 · 2024</p><p>Riley entra na adolescência e novas emoções chegam à sua mente, mudando o equilíbrio do grupo.</p></div></div></section>
+    <section class="detalhe" id="stranger"><a href="#catalogo">← Voltar</a><div class="detalhe-conteudo"><img class="detalhe-cartaz" src="https://image.tmdb.org/t/p/w500/49WJfeN0moxb9IPfGn8AIqMGskD.jpg" alt="Cartaz da série Stranger Things"><div class="detalhe-texto"><h2>Stranger Things</h2><p>★ 8,6/10 · 2016</p><p>O desaparecimento de um rapaz numa pequena cidade revela experiências secretas e uma dimensão aterradora.</p></div></div></section>
+    <section class="detalhe" id="wednesday"><a href="#catalogo">← Voltar</a><div class="detalhe-conteudo"><img class="detalhe-cartaz" src="https://image.tmdb.org/t/p/w500/9PFonBhy4cQy7Jz20NpMygczOkv.jpg" alt="Cartaz da série Wednesday"><div class="detalhe-texto"><h2>Wednesday</h2><p>★ 8,0/10 · 2022</p><p>Wednesday Addams investiga uma série de acontecimentos estranhos na Academia Nevermore.</p></div></div></section>
+    <section class="detalhe" id="paperman"><a href="#catalogo">← Voltar</a><div class="detalhe-conteudo"><img class="detalhe-cartaz" src="https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak%3D/v3/t/assets/p9558656_p_v8_ac.jpg" alt="Imagem ilustrativa de Paperman"><div class="detalhe-texto"><h2>Paperman</h2><p>★ 8,0/10 · 2012</p><p>Um homem solitário tenta reencontrar a mulher que viu numa estação, com a ajuda de alguns aviões de papel.</p></div></div></section>
+    <section class="detalhe" id="redballoon"><a href="#catalogo">← Voltar</a><div class="detalhe-conteudo"><img class="detalhe-cartaz" src="https://cdn.shopify.com/s/files/1/0037/8008/3782/files/le-ballon-rouge_51e74367_67d3a50d-f5fe-4114-9b5c-86a510c18b08_1024x1024.jpg?v=1677838959" alt="Imagem ilustrativa de O Balão Vermelho"><div class="detalhe-texto"><h2>O Balão Vermelho</h2><p>★ 8,1/10 · 1956</p><p>Um rapaz cria uma amizade inesperada com um balão vermelho que parece ter vontade própria.</p></div></div></section>
+    <section class="detalhe" id="irishman"><a href="#catalogo">← Voltar</a><div class="detalhe-conteudo"><img class="detalhe-cartaz" src="https://image.tmdb.org/t/p/w500/mbm8k3GFhXS0ROd9AD1gqYbIFbM.jpg" alt="Cartaz do filme O Irlandês"><div class="detalhe-texto"><h2>O Irlandês</h2><p>★ 7,8/10 · 2019</p><p>Um camionista recorda a sua vida ligada ao crime organizado e ao desaparecimento de um poderoso dirigente sindical.</p></div></div></section>
+    <section class="detalhe" id="roma"><a href="#catalogo">← Voltar</a><div class="detalhe-conteudo"><img class="detalhe-cartaz" src="https://www.washingtonpost.com/graphics/2019/entertainment/oscar-nominees-movie-poster-design/img/750/ROMA_Vertical-Huddle_RGB.jpg" alt="Cartaz do filme Roma"><div class="detalhe-texto"><h2>Roma</h2><p>★ 7,7/10 · 2018</p><p>Uma empregada doméstica trabalha para uma família de classe média na Cidade do México durante os anos 70.</p></div></div></section>
+    <section class="detalhe" id="ourplanet"><a href="#catalogo">← Voltar</a><div class="detalhe-conteudo"><img class="detalhe-cartaz" src="https://s2.glbimg.com/vlGJmQptI2kuyygwU8dJl1Dny2g%3D/620x850/e.glbimg.com/og/ed/f/original/2019/08/29/nosso-planeta-netflix.jpg" alt="Imagem da série documental Our Planet"><div class="detalhe-texto"><h2>Our Planet</h2><p>★ 9,3/10 · 2019</p><p>Uma série documental que explora a diversidade da vida selvagem e os habitats naturais do planeta.</p></div></div></section>
+    <section class="detalhe" id="octopus"><a href="#catalogo">← Voltar</a><div class="detalhe-conteudo"><img class="detalhe-cartaz" src="https://www.odunion.com/files/large/28677f0d1c68c98" alt="Cartaz do documentário My Octopus Teacher"><div class="detalhe-texto"><h2>My Octopus Teacher</h2><p>★ 8,1/10 · 2020</p><p>Um cineasta desenvolve uma ligação inesperada com um polvo que vive numa floresta de algas na África do Sul.</p></div></div></section>
+  </main>
+
+  <footer><a class="logo" href="#inicio">NETFLIX <span>2</span></a><p>Protótipo académico — não é um serviço oficial da Netflix.</p></footer>
+</body>
+</html>
